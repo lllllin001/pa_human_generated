@@ -1,0 +1,152 @@
+var main_trials = [
+	{
+		"attribute": 'blonde hair'
+	},
+	{
+		"attribute": 'wrinkled skin'
+	},
+	{
+		"attribute": 'a lip ring'
+	},
+	{
+		"attribute": 'a slim neck'
+	},
+	{
+		"attribute": 'sparkling eyes'
+	},
+	{
+		"attribute": 'thin eyebrows'
+	},
+	{
+		"attribute": 'light facial hair above the lip'
+	},
+	{
+		"attribute": 'facial stubble'
+	},
+	{
+		"attribute": 'no facial hair'
+	},
+	{
+		"attribute": 'a wig'
+	},
+	{
+		"attribute": 'shaggy hair'
+	},
+	{
+		"attribute": 'a bob haircut'
+	},
+	{
+		"attribute": 'a pixie cut'
+	},
+	{
+		"attribute": 'a shaved head'
+	},
+	{
+		"attribute": 'a sturdy face'
+	},
+	{
+		"attribute": 'a stern face'
+	},
+	{
+		"attribute": 'a square face'
+	},
+	{
+		"attribute": 'prominent cheekbones'
+	},
+	{
+		"attribute": 'round cheekbones'
+	},
+	{
+		"attribute": 'a lean facial structure'
+	},
+	{
+		"attribute": 'deep-set eyes'
+	},
+	{
+		"attribute": 'pronounced makeup'
+	},
+	{
+		"attribute": 'a full goatee'
+	},
+	{
+		"attribute": 'facial whiskers'
+	},
+	{
+		"attribute": 'a broad chin'
+	},
+	{
+		"attribute": 'a narrow forehead'
+	},
+	{
+		"attribute": 'a broad forehead'
+	},
+	{
+		"attribute": 'a small nose'
+	},
+	{
+		"attribute": 'a bulbous nose'
+	},
+	{
+		"attribute": 'a thick nasal bridge'
+	},
+	{
+		"attribute": 'colored lips'
+	},
+	{
+		"attribute": 'pink lips'
+	},
+	{
+		"attribute": 'thin lips'
+	},
+	{
+		"attribute": 'yellow teeth'
+	},
+	{
+		"attribute": 'tender skin'
+	},
+	{
+		"attribute": 'a ponytail'
+	},
+	{
+		"attribute": 'a trimmed beard'
+	},
+	{
+		"attribute": 'a shaved beard'
+	},
+	{
+		"attribute": 'a toothy smile'
+	},
+	{
+		"attribute": 'a toothless smile'
+	},
+	{
+		"attribute": 'a broad smile'
+	},
+	{
+		"attribute": 'a bright smile'
+	},
+	{
+		"attribute": 'styled hair'
+	},
+	{
+		"attribute": 'a thicker bottom lip'
+	},
+	{
+		"attribute": 'an Adam\'s apple'
+	},
+	{
+		"attribute": 'a soft jaw'
+	},
+	{
+		"attribute": 'earrings'
+	},
+	{
+		"attribute": 'sharp cheekbones'
+	},
+	{
+		"attribute": 'long hair'
+	},
+	{
+		"attribute": 'short hair'
+	}
+  ];
